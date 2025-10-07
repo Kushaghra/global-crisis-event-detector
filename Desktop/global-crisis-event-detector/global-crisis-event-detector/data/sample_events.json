@@ -1,0 +1,27 @@
+[
+    {
+        "text": "A magnitude 7.2 earthquake struck the coastal region of Chile yesterday, causing widespread damage in Santiago and surrounding areas. Local authorities have declared a state of emergency.",
+        "source": "news_agency",
+        "timestamp": "2025-09-29T10:00:00Z"
+    },
+    {
+        "text": "Severe flooding has displaced thousands of residents in southern France. Emergency services are conducting rescue operations in Marseille.",
+        "source": "social_media",
+        "timestamp": "2025-09-29T10:05:00Z"
+    },
+    {
+        "text": "Health officials report a new outbreak of the virus in London, with cases rapidly increasing. Hospitals are implementing emergency protocols.",
+        "source": "news_agency",
+        "timestamp": "2025-09-29T10:10:00Z"
+    },
+    {
+        "text": "Wildfire spreads rapidly in California's northern region, threatening several communities. Evacuation orders have been issued for affected areas.",
+        "source": "emergency_alert",
+        "timestamp": "2025-09-29T10:15:00Z"
+    },
+    {
+        "text": "Military conflict intensifies in the border region as tensions escalate. International observers report increased military activity.",
+        "source": "news_agency",
+        "timestamp": "2025-09-29T10:20:00Z"
+    }
+]
