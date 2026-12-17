@@ -1,0 +1,11 @@
+torch
+transformers>=4.40
+datasets
+scikit-learn
+pandas
+numpy
+plotly
+spacy>=3.7
+geopy
+python-dotenv
+pytest

@@ -1,0 +1,63 @@
+{
+  "dataset_sizes": {
+    "train": 53531,
+    "dev": 7793,
+    "test": 15160
+  },
+  "base_model": "distilbert-base-uncased",
+  "event_type": {
+    "num_labels": 4,
+    "labels": [
+      "earthquake",
+      "flood",
+      "hurricane",
+      "wildfire"
+    ],
+    "Keyword rules": {
+      "accuracy": 0.858377308707124,
+      "macro_f1": 0.8483170080007933,
+      "weighted_f1": 0.8621721033731095
+    },
+    "TF-IDF + LogReg": {
+      "accuracy": 0.9711741424802111,
+      "macro_f1": 0.9659257415098967,
+      "weighted_f1": 0.9710913706792152
+    },
+    "Fine-tuned DistilBERT": {
+      "accuracy": 0.9795514511873351,
+      "macro_f1": 0.9756174998957896,
+      "weighted_f1": 0.9795347325982704,
+      "dev_macro_f1": 0.9745511058426342,
+      "train_minutes": 4.87418653567632,
+      "tweets_per_second": 1965.3030465765426
+    }
+  },
+  "humanitarian": {
+    "num_labels": 10,
+    "labels": [
+      "caution_and_advice",
+      "displaced_people_and_evacuations",
+      "infrastructure_and_utility_damage",
+      "injured_or_dead_people",
+      "missing_or_found_people",
+      "not_humanitarian",
+      "other_relevant_information",
+      "requests_or_urgent_needs",
+      "rescue_volunteering_or_donation_effort",
+      "sympathy_and_support"
+    ],
+    "TF-IDF + LogReg": {
+      "accuracy": 0.7476253298153034,
+      "macro_f1": 0.7195977398049087,
+      "weighted_f1": 0.744903242472576
+    },
+    "Fine-tuned DistilBERT": {
+      "accuracy": 0.7755936675461741,
+      "macro_f1": 0.7515870878685303,
+      "weighted_f1": 0.7711986291940464,
+      "dev_macro_f1": 0.7557582634171169,
+      "train_minutes": 4.9890466094017025,
+      "tweets_per_second": 1907.7891411196
+    }
+  }
+}

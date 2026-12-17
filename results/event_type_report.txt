@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+  earthquake      0.973     0.966     0.969      1773
+       flood      0.984     0.972     0.978      2214
+   hurricane      0.981     0.987     0.984      8966
+    wildfire      0.974     0.969     0.971      2207
+
+    accuracy                          0.980     15160
+   macro avg      0.978     0.973     0.976     15160
+weighted avg      0.980     0.980     0.980     15160

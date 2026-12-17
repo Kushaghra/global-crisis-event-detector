@@ -1,0 +1,5 @@
+# Extra packages for the live Kafka + Spark + Dash mode (local machine).
+-r requirements.txt
+kafka-python>=2.0.2
+pyspark>=3.5
+dash>=2.16
